@@ -109,7 +109,7 @@ button:focus,
   box-shadow: 0 4px 32px 0 rgba(80, 120, 255, 0.10),
               0 1.5px 8px 0 rgba(44, 62, 80, 0.10);
   border: 1.5px solid rgba(127, 156, 245, 0.12);
-  transition: box:shadow 0.2s, border 0.2s, transform 0.2s;
+  transition: box-shadow 0.2s, border 0.2s, transform 0.2s;
 }
 
 .card:hover,
