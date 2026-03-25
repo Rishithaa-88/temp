@@ -4,7 +4,7 @@ import { Observable } from 'rxjs';
 
 @Injectable({ providedIn: 'root' })
 export class BackendApiService {
-  private apiUrl = 'http://localhost:8002'; // Use environment variable in production
+  private apiUrl = `http://${window.location.hostname}:8002`; // Use environment variable in production
 
   constructor(private http: HttpClient) {}
 

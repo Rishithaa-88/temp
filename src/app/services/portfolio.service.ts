@@ -8,7 +8,7 @@ import { Portfolio, Holding, DashboardMetrics } from '../models';
   providedIn: 'root'
 })
 export class PortfolioService {
-  private apiUrl = 'http://localhost:8080/api/portfolios';
+  private apiUrl = `http://${window.location.hostname}:8080/api/portfolios`;
   private portfoliosSubject = new BehaviorSubject<Portfolio[]>([]);
   public portfolios$ = this.portfoliosSubject.asObservable();
 

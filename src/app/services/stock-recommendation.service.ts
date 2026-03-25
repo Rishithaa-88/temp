@@ -26,7 +26,7 @@ export interface RecommendationResponse {
 
 @Injectable({ providedIn: 'root' })
 export class StockRecommendationService {
-  private apiUrl = 'http://localhost:8000/recommend'; // Updated to point to ML service port 8000
+  private apiUrl = `http://${window.location.hostname}:8000/recommend`; // Updated to point to ML service port 8000
 
   constructor(private http: HttpClient) {}
 
