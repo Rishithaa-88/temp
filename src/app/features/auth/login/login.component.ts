@@ -18,7 +18,7 @@ import { AuthService } from '../../../services/auth.service';
           <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl mx-auto mb-4 flex items-center justify-center shadow-lg hover:shadow-blue-500/50 transition-shadow duration-300">
             <span class="text-2xl font-bold text-white">W</span>
           </div>
-          <h1 class="text-3xl font-bold text-white mb-2">StockPilot</h1>
+          <h1 class="text-3xl font-bold text-white mb-2">WealthScope</h1>
           <p class="text-slate-400">Smart Portfolio Management</p>
         </div>
 
