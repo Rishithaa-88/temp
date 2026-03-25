@@ -6,7 +6,7 @@ import { CommonModule } from '@angular/common';
   standalone: true,
   imports: [CommonModule],
   template: `
-    <div class="min-h-screen bg-gradient-to-br from-slate-950 via-blue-950 to-purple-950">
+    <div class="min-h-screen ">
       <div class="container mx-auto px-6 py-12 max-w-3xl">
         <h1 class="text-4xl font-bold text-white mb-8">Terms of Service</h1>
         <div class="space-y-8 text-slate-300">
