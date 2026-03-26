@@ -7,16 +7,16 @@ echo "=========================================================="
 
 # 1. Setup and start Python ML Backend
 echo "📦 Setting up Machine Learning Backend..."
-cd stock-backend/ml_service || exit
+cd ai-service || exit
 
 # Create virtual environment if it doesn't exist
-if [ ! -d "../../.venv" ]; then
+if [ ! -d ".venv" ]; then
     echo "Creating Python virtual environment..."
-    python3 -m venv ../../.venv
+    python3 -m venv .venv
 fi
 
 # Activate virtual environment
-source ../../.venv/bin/activate
+source .venv/bin/activate
 
 # Install dependencies
 echo "Installing Python dependencies..."
@@ -30,7 +30,7 @@ echo "Backend running with PID: $BACKEND_PID"
 
 # 2. Setup and start Go Backend
 echo "📦 Setting up Go Backend..."
-cd ../ || exit
+cd ../backend || exit
 echo "Installing Go dependencies..."
 go mod tidy
 echo "🟢 Starting Go Server on port 8080..."
@@ -40,7 +40,7 @@ echo "Go Backend running with PID: $GO_BACKEND_PID"
 
 # 3. Setup and start Angular Frontend
 echo "📦 Returning to project root to start Frontend..."
-cd ../
+cd ../Frontend || exit
 
 # Install node dependencies if not present
 if [ ! -d "node_modules" ]; then
