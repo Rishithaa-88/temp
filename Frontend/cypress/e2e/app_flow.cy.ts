@@ -7,12 +7,12 @@ describe('WealthScope E2E Flow', () => {
     cy.contains('WealthScope').should('be.visible');
     
     // Attempt interaction logic
-    cy.contains('Get Started', { matchCase: false }).click();
+    cy.contains('Get Started').click();
     
     // Verify routing 
     cy.url().should('include', '/auth/login');
     
     // Verify target page rendered
-    cy.contains('Sign In', { matchCase: false }).should('be.visible');
+    cy.contains('Sign In').should('be.visible');
   });
 });
